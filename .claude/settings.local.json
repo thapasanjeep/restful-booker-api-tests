@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p api tests)",
+      "Bash(touch api/__init__.py tests/__init__.py conftest.py pytest.ini requirements.txt)"
+    ]
+  }
+}
